@@ -109821,6 +109821,7 @@ wykop.pl$badfilter
 ||buy-ap.piano.io^
 ||buy-banner.com^
 ||buy-bestantivirus.com^
+||buy-bitcoin.pagedemo.co^
 ||buy-cheap-online.info^
 ||buy-cheap-pills-order-online.com^
 ||buy-cheap-windows-keys.com^
@@ -197328,6 +197329,7 @@ wykop.pl$badfilter
 ||epicoffice.xyz^
 ||epicoldschool.com^
 ||epicooler-ss.checkoutera.com^
+||epicooler.checkoutera.com^
 ||epicoolerde.consumereviewsguide.com^
 ||epicoolerklima.shop^
 ||epicoptiplex.live^
@@ -256687,6 +256689,7 @@ wykop.pl$badfilter
 ||h4cpcu.qpon^
 ||h4crrebc1mn9tlccmi96zjm.cfd^
 ||h4dq5hv.cn^
+||h4g3z1-fake.web.app^
 ||h4g3z1-multi.web.app^
 ||h4g3z1-native-amazon.web.app^
 ||h4g3z1-native-apple.web.app^
@@ -800113,4 +800116,4 @@ wykop.pl$badfilter
 ||zzzwowosss.com^
 ||zzzzzzzz.su^
 
-! Last updated: 2026-12-01 18:19:38 UTC
+! Last updated: 2026-12-01 18:23:34 UTC
