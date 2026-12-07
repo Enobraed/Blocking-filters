@@ -27007,6 +27007,7 @@ wykop.pl$badfilter
 ||ad.outstream.today^
 ||ad.owlair.net^
 ||ad.oyy.ru^
+||ad.ozone.ru^
 ||ad.page^
 ||ad.pagosocial.com^
 ||ad.palazzoadm.com.br^
@@ -27445,6 +27446,7 @@ wykop.pl$badfilter
 ||ad1.udn.com^
 ||ad1.vibio.tv^
 ||ad1.virtualave.com^
+||ad1.xiaomi.com^
 ||ad1.zhivida.xyz^
 ||ad10.bannerbank.ru^
 ||ad10.checkm8.com^
@@ -27655,6 +27657,7 @@ wykop.pl$badfilter
 ||ad4.com.cn^
 ||ad4.gameshub.mobi^
 ||ad4.gueb.com^
+||ad4.mail.ru^
 ||ad4.motivation-letter.net^
 ||ad4.on.cc^
 ||ad4.sibnet.ru^
@@ -28145,6 +28148,8 @@ wykop.pl$badfilter
 ||adblockstrtech.link^
 ||adblockultra.com^
 ||adblogger-helper.ru^
+||adblogger.vk.com^
+||adblogger.vk.ru^
 ||adblox.org^
 ||adbmetrics.abc.es^
 ||adbmetrics.blogasturias.com^
@@ -29635,6 +29640,7 @@ wykop.pl$badfilter
 ||admerize.be^
 ||admetix.com^
 ||admetr.ru^
+||admetrica.ru^
 ||admetrics.events^
 ||admetricslab.org^
 ||admetricspro.com^
@@ -29917,6 +29923,7 @@ wykop.pl$badfilter
 ||admob.sg^
 ||admob.tw^
 ||admob.vn^
+||admob.xiaomi.com^
 ||admobclick.com^
 ||admobe.com^
 ||admobile.com^
@@ -30918,6 +30925,7 @@ wykop.pl$badfilter
 ||ads-fusion-prod.s3.eu-west-1.amazonaws.com^
 ||ads-game-187f4.firebaseapp.com^
 ||ads-game-configuration-master.ads.prd.ie.internal.unity3d.com^
+||ads-gate.wildberries.ru^
 ||ads-gateway.sf-insights.io^
 ||ads-gb-nfl.yinzcam.com^
 ||ads-gdl.imovideo.ru^
@@ -33449,6 +33457,7 @@ wykop.pl$badfilter
 ||ads.vipcams.com^
 ||ads.vipsxxx.com^
 ||ads.vipulanand.in^
+||ads.viqeo.tv^
 ||ads.viralize.tv^
 ||ads.virginislandsdailynews.com^
 ||ads.virtual-nights.com^
@@ -33461,6 +33470,7 @@ wykop.pl$badfilter
 ||ads.vizio.com^
 ||ads.vjaffiliates.com^
 ||ads.vk.com^
+||ads.vk.ru^
 ||ads.vlr.vn^
 ||ads.vmedija.lt^
 ||ads.vnhell.com^
@@ -33538,6 +33548,7 @@ wykop.pl$badfilter
 ||ads.whoishostingthis.com^
 ||ads.wiezoekje.nl^
 ||ads.wikia.nocookie.net^
+||ads.wildberries.ru^
 ||ads.win555capi.com^
 ||ads.wineenthusiast.com^
 ||ads.winmediasyndication.ro^
@@ -33584,6 +33595,9 @@ wykop.pl$badfilter
 ||ads.yahoo.de^
 ||ads.yam.com^
 ||ads.yandex.com^
+||ads.yandex.ru^
+||ads.yandex^
+||ads.yango.com^
 ||ads.yankscash.com^
 ||ads.yap.yahoo.com^
 ||ads.ycd.hu^
@@ -34065,6 +34079,7 @@ wykop.pl$badfilter
 ||adsaccount.appcpi.net^
 ||adsadmin.corusradionetwork.com^
 ||adsadminister.com^
+||adsadvisor.io^
 ||adsafee.io^
 ||adsafeprotected.com^
 ||adsafety.net^
@@ -34255,6 +34270,7 @@ wykop.pl$badfilter
 ||adsensecamp.com^
 ||adsensecustomsearchads.com^
 ||adsensedetective.com^
+||adsenseformobileapps.com^
 ||adsenseguard.com^
 ||adsensei.ai^
 ||adserv.ai^
@@ -35461,6 +35477,7 @@ wykop.pl$badfilter
 ||adstub.net^
 ||adstuber.com^
 ||adstudio-asset-lib.flashtalking.com^
+||adstudio-assets.scdn.co^
 ||adstudio.cloud^
 ||adstuna.com^
 ||adstune.com^
@@ -36041,6 +36058,7 @@ wykop.pl$badfilter
 ||adv.noi.md^
 ||adv.noordkop247.nl^
 ||adv.office-partner.de^
+||adv.ozon.ru^
 ||adv.p2pbg.com^
 ||adv.pconline.com.cn^
 ||adv.pdbox.co.kr^
@@ -36077,6 +36095,8 @@ wykop.pl$badfilter
 ||adv.videomega.tv^
 ||adv.virgilio.it^
 ||adv.vivere.srl^
+||adv.vk.com^
+||adv.vk.ru^
 ||adv.vz.ru^
 ||adv.webmd.com^
 ||adv.webvariant.com^
@@ -36085,6 +36105,7 @@ wykop.pl$badfilter
 ||adv.wp.pl^
 ||adv.xmmku.com^
 ||adv.xossip.com^
+||adv.yandex.com^
 ||adv.yandex.ru^
 ||adv.yo.cz^
 ||adv.yuetnc.com^
@@ -36293,9 +36314,15 @@ wykop.pl$badfilter
 ||advert*.livesportmedia.eu^
 ||advert*.ultraweb.hu^
 ||advert-admin.vnay.vn^
+||advert-api-sandbox.wb.ru^
+||advert-api-sandbox.wildberries.ru^
+||advert-api.wb.ru^
+||advert-api.wildberries.ru^
 ||advert-content.com^
 ||advert-creatives.s3.amazonaws.com^
 ||advert-layer.de^
+||advert-media-api.wb.ru^
+||advert-media-api.wildberries.ru^
 ||advert-prod.hyrz.qq.com^
 ||advert-server.elecfans.com^
 ||advert-statistic-vip.xunlei.com^
@@ -36407,7 +36434,9 @@ wykop.pl$badfilter
 ||advertiser.jeeone.com^
 ||advertiser.net^
 ||advertiser.wbtrk.net^
+||advertisercommunity.com^
 ||advertisers.app-shake.com^
+||advertiserscommunity.com^
 ||advertiseru.net^
 ||advertiserubyproximity.com^
 ||advertiserurl.com^
@@ -36647,6 +36676,7 @@ wykop.pl$badfilter
 ||advivify.g2afse.com^
 ||advjpbbhiwoccqa.com^
 ||advjump.com^
+||advk.vk.ru^
 ||advkino.ru^
 ||advland.ru^
 ||advlenderssupport.com^
@@ -36825,8 +36855,10 @@ wykop.pl$badfilter
 ||adwords-google.cn^
 ||adwords-login.org^
 ||adwords-loginm.online^
+||adwords.com^
 ||adwords2.paretologic.revenuewire.net^
 ||adwordsalert.com^
+||adwordsexpress.com^
 ||adwordsmarket.com^
 ||adwordsuspensionsupport.com^
 ||adworkmedia.com^
@@ -39020,6 +39052,7 @@ wykop.pl$badfilter
 ||agency-ad-global.com^
 ||agency-ad-network.com^
 ||agency-ad-partner.com^
+||agency-adv.ozon.ru^
 ||agency-connect-center.com^
 ||agency-connection-hub.com^
 ||agency-digital-connect.com^
@@ -56622,6 +56655,7 @@ wykop.pl$badfilter
 ||analytics-acc.ic.uva.nl^
 ||analytics-ad-eyu9u2md.kgslb.com^
 ||analytics-ads.cdn.intigral-ott.net^
+||analytics-adv.ozon.ru^
 ||analytics-agence.fr^
 ||analytics-aiforteachinginnovation.efi.ed.ac.uk^
 ||analytics-alb-1319867483.eu-west-1.elb.amazonaws.com^
@@ -57186,6 +57220,7 @@ wykop.pl$badfilter
 ||analytics-stage.adobe.com^
 ||analytics-stage.avcdn.net^
 ||analytics-stage.ff.avast.com^
+||analytics-stage.wildberries.ru^
 ||analytics-staging.ahrefs.dev^
 ||analytics-staging.cumomey.com^
 ||analytics-staging.sesaab.it^
@@ -65088,6 +65123,7 @@ wykop.pl$badfilter
 ||analytics.vixcloud.co^
 ||analytics.viz-story.com^
 ||analytics.vk.asahi.co.jp^
+||analytics.vk.com^
 ||analytics.vk.ru^
 ||analytics.vkdoc.net^
 ||analytics.vlaggenunie.nl^
@@ -65331,6 +65367,7 @@ wykop.pl$badfilter
 ||analytics.wikimedia.org^
 ||analytics.wikitide.net^
 ||analytics.wikosoft.de^
+||analytics.wildberries.ru^
 ||analytics.wildix.com^
 ||analytics.wildlifestudios.com^
 ||analytics.wildtangent.com^
@@ -68518,6 +68555,7 @@ wykop.pl$badfilter
 ||aod719.bloominggood.eu^
 ||aod719.bloominggood.fr^
 ||aod719.bloominggood.nl^
+||aodahl.com^
 ||aodainusinh-cuoinam20233.weebly.com^
 ||aodaisieuvietnhi2022.weebly.com^
 ||aodhnoaolqxkm.space^
@@ -72129,6 +72167,7 @@ wykop.pl$badfilter
 ||app-mail-account-reverification.com^
 ||app-matomo-prd-weu1-app.azurewebsites.net^
 ||app-mav.xyz^
+||app-measurement-cn.com^
 ||app-medfiles.com^
 ||app-medfilles.com^
 ||app-messaging.insurads.com^
@@ -90118,6 +90157,7 @@ wykop.pl$badfilter
 ||begingo.cn^
 ||beginnerhooligansnob.com^
 ||beginnerpancake.com^
+||beginners-adv.ozon.ru^
 ||beginnersupport.com^
 ||beginning-after-the-end-lordserial.top^
 ||beginning-after-the-end.cam^
@@ -106246,6 +106286,7 @@ wykop.pl$badfilter
 ||bs.commontools.net^
 ||bs.cpcempower.com^
 ||bs.direct^
+||bs.mail.ru^
 ||bs.maltedsanxious.com^
 ||bs.mybb.ru^
 ||bs.nakanohito.jp^
@@ -127192,6 +127233,7 @@ wykop.pl$badfilter
 ||clck.yandex.com.tr^
 ||clck.yandex.com^
 ||clck.yandex.net^
+||clck.yandex.ru^
 ||clck.yango.com^
 ||clckcloud.com^
 ||clckdm.domclick.ru^
@@ -152086,6 +152128,7 @@ wykop.pl$badfilter
 ||cxhdjg.com^
 ||cxhjeu8kbm3r75.rest^
 ||cxhqp.com^
+||cxhub.ru^
 ||cxi.mybluehost.me^
 ||cxiegxvvbtmxo.space^
 ||cxilaixzczxkx.space^
@@ -156315,8 +156358,10 @@ wykop.pl$badfilter
 ||dahhegnmbrdgv.site^
 ||dahkexes.com^
 ||dahku.ru^
+||dahl.su^
 ||dahliascobble.shop^
 ||dahllite.us^
+||dahlmessenger.com^
 ||dahomanbespatespited.cfd^
 ||dahomeyrooed.cfd^
 ||dahracppb.com^
@@ -178507,6 +178552,7 @@ wykop.pl$badfilter
 ||doubleadserve.com^
 ||doublebitcoin.win^
 ||doubleclick-cn.net^
+||doubleclick.cn^
 ||doubleclick.com^
 ||doubleclick.ctfile.com^
 ||doubleclick.d4p.net^
@@ -205798,6 +205844,7 @@ wykop.pl$badfilter
 ||facebookadconsultant.com^
 ||facebookadconsultants.com^
 ||facebookadconsulting.com^
+||facebookads.com^
 ||facebookads.company^
 ||facebookads.studio^
 ||facebookadvertisingagency.net^
@@ -239574,6 +239621,7 @@ wykop.pl$badfilter
 ||google-analytics-mcp.com^
 ||google-analytics-s3.com^
 ||google-analytics-service.com^
+||google-analytics-suite.ozon.ru^
 ||google-analytics.bi.owox.com^
 ||google-analytics.com^
 ||google-analytics.de.appwesome.com^
@@ -239885,6 +239933,8 @@ wykop.pl$badfilter
 ||google9wey8k.vip^
 ||googleaccountnotworking.wordpress.com^
 ||googleaccountsupport.com^
+||googleadapis.com^
+||googleadapis.l.google.com^
 ||googleads-cn.com^
 ||googleads.com^
 ||googleads.g.doubleclick-cn.net^
@@ -240010,6 +240060,7 @@ wykop.pl$badfilter
 ||googlesupportphonenumberaustralia.page.tl^
 ||googlesupportteam.com^
 ||googlesyndicatio.com^
+||googlesyndication-cn.com^
 ||googlesyndication.com^
 ||googletagmanage.com^
 ||googletagmanager-cn.com^
@@ -240020,6 +240071,7 @@ wykop.pl$badfilter
 ||googletagservices-cn.com^
 ||googletagservices.com^
 ||googletest.cn^
+||googletraveladservices-cn.com^
 ||googletraveladservices.com^
 ||googleurlnew.vercel.app^
 ||googleusacontent.com^
@@ -330400,6 +330452,7 @@ wykop.pl$badfilter
 ||loyalistsix.stream^
 ||loyallylunacy.com^
 ||loyallytwo.stream^
+||loyalnost-adv.ozon.ru^
 ||loyalone.stream^
 ||loyalpalpatelair.com^
 ||loyalpaycore-club.pages.dev^
@@ -347224,6 +347277,7 @@ wykop.pl$badfilter
 ||mc.yandex.com^
 ||mc.yandex.kz^
 ||mc.yandex.md^
+||mc.yandex.net^
 ||mc.yandex.ru^
 ||mc.yango.com^
 ||mc0pagg4ao.com^
@@ -356887,6 +356941,8 @@ wykop.pl$badfilter
 ||metrika.ron.si^
 ||metrika.traff.space^
 ||metrika.yandex.com.tr^
+||metrika.yandex.com^
+||metrika.yandex.net^
 ||metrika.yandex.ru^
 ||metrilo.com^
 ||metring.stream^
@@ -358708,6 +358764,7 @@ wykop.pl$badfilter
 ||microsoftactivedirectory.com^
 ||microsoftad.com^
 ||microsoftadmin.net^
+||microsoftads.com^
 ||microsoftadvancedthreatanalytics.com^
 ||microsoftadvancedthreatanalytics2016.com^
 ||microsoftagain.com^
@@ -361047,6 +361104,7 @@ wykop.pl$badfilter
 ||misblackfriday.com^
 ||misc-api.afafb.com^
 ||misc.api.snaptube.app^
+||misc.in.duokanbox.com^
 ||misc.pandora.xiaomi.com^
 ||miscaleparelings.com^
 ||miscarriageapartment.com^
@@ -364158,6 +364216,7 @@ wykop.pl$badfilter
 ||mobilead.kuwo.cn^
 ||mobilead.vn^
 ||mobileadexchange.net^
+||mobileads.google.com^
 ||mobileads.indiatimes.com^
 ||mobileads.msn.com^
 ||mobileads.ru^
@@ -371891,6 +371950,7 @@ wykop.pl$badfilter
 ||myadvncssupport.com^
 ||myadvocado.com^
 ||myadwin.com^
+||myadx.net^
 ||myaffiliateprogram.com^
 ||myaffiliates.com^
 ||myaffpartners.com^
@@ -373617,6 +373677,7 @@ wykop.pl$badfilter
 ||mytrixhalogptreview.com^
 ||mytrixhalogptreview.org^
 ||mytrixhalogptsoft.com^
+||mytrk.link^
 ||mytrk.xyz^
 ||mytrk1.com^
 ||mytruidenity.com^
@@ -377143,6 +377204,7 @@ wykop.pl$badfilter
 ||neloria.shop^
 ||nelp-defender.pro^
 ||nelquri.shop^
+||nelreports.net^
 ||nelsia-office.fr^
 ||nelson.cpcempower.com^
 ||nelsonsbubby.com^
@@ -378842,6 +378904,7 @@ wykop.pl$badfilter
 ||new-accountlocked.com^
 ||new-accounts.com^
 ||new-adtest.pages.dev^
+||new-adv.ozon.ru^
 ||new-analytics-production.threshold360.com^
 ||new-analytics.crocobet.com^
 ||new-analytics.sanita.puglia.it^
@@ -399344,6 +399407,7 @@ wykop.pl$badfilter
 ||onemarketingazeuapglazcare.112.2o7.net^
 ||onematomo.com^
 ||onember.vip^
+||oneme.ru^
 ||onemeus.com^
 ||oneminute.support^
 ||oneminuteplayfestival.org^
@@ -422235,6 +422299,7 @@ wykop.pl$badfilter
 ||pixel.wp.pl^$important
 ||pixel.wp.tv^
 ||pixel.yabidos.com^
+||pixel.yandex.com^
 ||pixel.yext-pub.com^
 ||pixel.yobi.ai^
 ||pixel.yola.com^
@@ -434184,6 +434249,7 @@ wykop.pl$badfilter
 ||produto-walmart.com^
 ||produto.jorgepenillo.com.br^
 ||prodvigator.ua^
+||prodvizhenie-adv.ozon.ru^
 ||prodvizhenie-pinterest.ru^
 ||proedgeinc.com^
 ||proeke.top^
@@ -444227,6 +444293,7 @@ wykop.pl$badfilter
 ||questionmarket.com^
 ||questionnaire-buzz-row-trainer.trycloudflare.com^
 ||questionneuroticgrief.com^
+||questions-adv.ozon.ru^
 ||questions-usaca.review^
 ||questions.theanswerco.com^
 ||questionschildish.com^
@@ -446716,6 +446783,7 @@ wykop.pl$badfilter
 ||r1.ddlnk.net^
 ||r1.kill-bot.ru^
 ||r1.literotica.com^
+||r1.mail.ru^
 ||r1.outbrain.com^
 ||r1.ritikajoshi.com^
 ||r1.romeflirt.com^
@@ -453359,6 +453427,7 @@ wykop.pl$badfilter
 ||reef-portugal.com^
 ||reef-reefed.stream^
 ||reef-yieldwick.shop^
+||reef.vk-cdn.net^
 ||reefassetholm-system.cyou^
 ||reefclips.net^
 ||reefclubcasino.com^
@@ -479062,6 +479131,7 @@ wykop.pl$badfilter
 ||sentry-apm.geekadm.net^
 ||sentry-app.kryptex.org^
 ||sentry-app.postmanlabs.com^
+||sentry-cdn.com^
 ||sentry-cliapps.ottcds.peacocktv.com.edgesuite.net^
 ||sentry-cliapps.ottcds.peacocktv.com^
 ||sentry-collect.jjshouse.com^
@@ -479111,6 +479181,7 @@ wykop.pl$badfilter
 ||sentry-new.sportdream.net^
 ||sentry-new.wialon.net^
 ||sentry-next.wixpress.com^
+||sentry-ng.g.smailru.net^
 ||sentry-oversea.sunborngame.com^
 ||sentry-ovs.duowan.com^
 ||sentry-preview.afafb.com^
@@ -479260,10 +479331,12 @@ wykop.pl$badfilter
 ||sentry.cvtapi.com^
 ||sentry.cyberghostvpn.com^
 ||sentry.d.mi.com^
+||sentry.d.xiaomi.net^
 ||sentry.dailyart.nodea.net.pl^
 ||sentry.dantoo.cloud^
 ||sentry.dantri.com.vn^
 ||sentry.darkfans.com^
+||sentry.dev-my.com^
 ||sentry.dev-my.games^
 ||sentry.dev.teramind.co^
 ||sentry.dhgate.com^
@@ -487202,6 +487275,8 @@ wykop.pl$badfilter
 ||sferaai.digital^
 ||sferaai.org^
 ||sfereon2.com^
+||sferum-dev.ru^
+||sferum.ru^
 ||sferzspett.casa^
 ||sfetic.com^
 ||sfewgzxnxvroe.space^
@@ -515827,6 +515902,7 @@ wykop.pl$badfilter
 ||src.webpu.sh^
 ||src1.minibai.com^
 ||srcap.4patriots.com^
+||srch-telemeter10.g.smailru.net^
 ||srch-visitor-s94.click^
 ||srchdeals.com^
 ||srchelectronics.com^
@@ -532222,6 +532298,7 @@ wykop.pl$badfilter
 ||stackpile.io^
 ||stackrealreliant.com^
 ||stacks.digitalbox.workers.dev^
+||stacks.vk-portal.net^
 ||stacksa.shop^
 ||stacksdrill.qpon^
 ||stackstaging.com^
@@ -561022,6 +561099,8 @@ wykop.pl$badfilter
 ||target.virginmoney.com.au^
 ||target.visitandorra.com^
 ||target.vivid.com^
+||target.vk.com^
+||target.vk.ru^
 ||target.volkswagenfinancialservices.nl^
 ||target.vpk.name^
 ||target.vr-bankenportal.de^
@@ -576667,6 +576746,7 @@ wykop.pl$badfilter
 ||tjpv.twh5.com^
 ||tjpzulhghqai.com^
 ||tjq79jjz.noirci.studio^
+||tjqonline.cn^
 ||tjqskryhjibxj.site^
 ||tjquz.flor.com^
 ||tjqwbnhnazllz.online^
@@ -585253,6 +585333,7 @@ wykop.pl$badfilter
 ||tracker.wpserveur.net^
 ||tracker.wuerzburg.ihk.de^
 ||tracker.xgen.dev^
+||tracker.xiaomixiaoai.com^
 ||tracker.yfanads.com^
 ||tracker.yolo247.com^
 ||tracker.zappyrent.com^
@@ -595129,6 +595210,7 @@ wykop.pl$badfilter
 ||tusbeneficiosvip.click^
 ||tusbpuqtobu.in^
 ||tuscanypointevillas.com^
+||tusco.ru^
 ||tuscum-cdn-settings.appsflyersdk.com^
 ||tuscum-launches.appsflyersdk.com^
 ||tuscwopt.com^
@@ -628052,6 +628134,7 @@ wykop.pl$badfilter
 ||web-analytics.sangeethamobiles.com^
 ||web-analytics.trayalabs.com^
 ||web-analytics.uni-muenchen.de^
+||web-analytics.wildberries.ru^
 ||web-analytics.wzl-iqs.rwth-aachen.de^
 ||web-analytics.zaonce.net^
 ||web-antivirus.ru^
@@ -767517,6 +767600,13 @@ wykop.pl$badfilter
 ||xapi.apk.v-mate.mobi^
 ||xapi.jads.co^
 ||xapi.juicyads.com^
+||xapi.ozon.by^
+||xapi.ozon.com.by^
+||xapi.ozon.com.kz^
+||xapi.ozon.com^
+||xapi.ozon.kz^
+||xapi.ozon.ru^
+||xapi.ozonru.me^
 ||xapi.shastic.com^
 ||xapi.xfinity.com^
 ||xapmeli.shop^
@@ -774282,6 +774372,7 @@ wykop.pl$badfilter
 ||yandex-market-onlain.cfd^
 ||yandex-market-online.cfd^
 ||yandex-market.cfd^
+||yandex-metrica.ru^
 ||yandex-music.ru^
 ||yandex-one.com^
 ||yandex-one.ru^
@@ -774473,6 +774564,7 @@ wykop.pl$badfilter
 ||yangaliofar.cfd^
 ||yangibeauty.com^
 ||yangliu.ink^
+||yango-ads.com^
 ||yangot.com^
 ||yangshengzu.cn^
 ||yangshenyanplatform.com^
@@ -786244,4 +786336,4 @@ wykop.pl$badfilter
 ||zzzwowosss.com^
 ||zzzzzzzz.su^
 
-! Last updated: 2026-12-07 04:52:03 UTC
+! Last updated: 2026-12-07 04:55:09 UTC
